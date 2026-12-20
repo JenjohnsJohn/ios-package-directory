@@ -1,0 +1,27 @@
+[
+  {
+    "name": "SwiftSoup",
+    "url": "https://github.com/scinfu/SwiftSoup",
+    "reason": "Parse headings and canonical links from an HTML fixture."
+  },
+  {
+    "name": "Nuke",
+    "url": "https://github.com/kean/Nuke",
+    "reason": "Manage thumbnail resizing and cancellation when cells are recycled."
+  },
+  {
+    "name": "SQLite.swift",
+    "url": "https://github.com/stephencelis/SQLite.swift",
+    "reason": "Persist normalized bookmark keys and index titles for offline queries."
+  },
+  {
+    "name": "swift-collections",
+    "url": "https://github.com/apple/swift-collections",
+    "reason": "Keep a bounded recent-items deque without shifting a large array."
+  },
+  {
+    "name": "swift-dependencies",
+    "url": "https://github.com/pointfreeco/swift-dependencies",
+    "reason": "Swap clocks and network loaders for deterministic tests."
+  }
+]
